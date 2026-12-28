@@ -43,7 +43,7 @@
     "test": "npm run build && node --test"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "^2.5.0",
+    "@modelcontextprotocol/server": "^2.6.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -52,7 +52,7 @@
     "eslint": "^10.17.0",
     "prettier": "^3.10.3",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   },
   "engines": {
     "node": ">=20"
